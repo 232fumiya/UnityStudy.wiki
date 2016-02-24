@@ -16,7 +16,7 @@
 CSVファイルを読み込む時に使用する。　　
 
 #### JsonReader.cs  
-JSONファイルを読み込む時に使用する。[MiniJson.cs](https://gist.github.com/darktable/1411710)が必要になります。
+JSONファイルを読み込む時に使用する。[MiniJson.cs](https://gist.github.com/darktable/1411710)が必要になる。
 
 ## [Scripts/Sensor](https://github.com/232fumiya/UnityStudy/tree/master/Scripts/Sensor)
 AndroidやIOSなどのセンサ周りを扱うスクリプト置き場。
