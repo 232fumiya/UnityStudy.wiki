@@ -1,5 +1,3 @@
-# UnityStudy
-
 ## Editor
 
 ### [checker.cs](https://github.com/232fumiya/UnityStudy/blob/master/Editor/checker.cs)<br>
