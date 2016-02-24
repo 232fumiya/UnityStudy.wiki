@@ -1,3 +1,4 @@
+GitHubのWiki機能を学びつつ、自分が書いたコードの使い方を整理するための文書です。
 ## [Editor](https://github.com/232fumiya/UnityStudy/tree/master/Editor)
 エディター拡張用のスクリプト置き場　　
 #### checker.cs  
