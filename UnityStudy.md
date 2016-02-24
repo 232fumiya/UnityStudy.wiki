@@ -7,6 +7,9 @@ GitHubのWiki機能を学びつつ、自分が書いたコードで出来るこ�
 #### makeGameObj.cs
 オブジェクトを一括生成するエディター拡張です。
 
+#### makeStage.cs
+迷路などのステージをCSVデータから生成するエディター拡張です。  
+
 ## [Resources](https://github.com/232fumiya/UnityStudy/tree/master/Resources)
 [DataReader](https://github.com/232fumiya/UnityStudy/tree/master/Scripts/DataReader)用のデータ置き場です。　　
 
