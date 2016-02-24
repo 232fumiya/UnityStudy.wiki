@@ -1,6 +1,14 @@
 GitHubのWiki機能を学びつつ、自分が書いたコードを忘れないようにするための文書です。
-## [Editor](https://github.com/232fumiya/UnityStudy/tree/master/Editor)
-エディター拡張用のスクリプト置き場です。　　
+##目次  
+#### 1. [Editor](#editor)
+#### 2. [Resources](#resources)
+#### 3. [Scripts/DataReader](#scriptsdatareader)
+#### 4. [Scripts/Sensor](#scriptssensor)
+#### 5. [Scripts/Web](#scriptsweb)
+#### 6. [ServerSide](#serverside)  
+
+## [Editor](https://github.com/232fumiya/UnityStudy/tree/master/Editor)  
+エディター拡張用のスクリプト置き場です。  
 #### checker.cs  
 処理速度を意識しながら開発したい時に、すぐにFPS設定などが確認できるようなエディター拡張です。（未完成）
 
