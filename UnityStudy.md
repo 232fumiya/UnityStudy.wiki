@@ -39,7 +39,7 @@ GoogleMapAPIから画像を拾ってくる。
 #### sendTest.cs  
 [sendDataTest.php](https://github.com/232fumiya/UnityStudy/blob/master/ServerSide/sendDataTest.php)に文字列を送る。
 
-## [Scripts/ServerSide](https://github.com/232fumiya/UnityStudy/tree/master/ServerSide)
+## [ServerSide](https://github.com/232fumiya/UnityStudy/tree/master/ServerSide)
 Web通信のサーバ側のコード置き場　　
 #### sendDataTest.php　　
 [sendTest.cs](https://github.com/232fumiya/UnityStudy/tree/master/Scripts/Web/sendTest.cs)から来たデータをデータベースに送る。
