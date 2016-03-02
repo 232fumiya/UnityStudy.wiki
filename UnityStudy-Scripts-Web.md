@@ -6,3 +6,6 @@ GoogleMapAPIから画像を拾ってきます。
 
 #### sendTest.cs  
 [sendDataTest.php](https://github.com/232fumiya/UnityStudy/blob/master/ServerSide/sendDataTest.php)に文字列を送ります。
+
+#### sampleTwitter.cs  
+投稿用URLをブラウザで開きます・定型文とかスコアくらいなら、すぐにゲームに組み込めそうでよさげですね。
